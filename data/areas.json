@@ -1,0 +1,63 @@
+{
+  "nests": [
+    { "label": "Tier 1", "corners": [[276, 476], [305, 496]] },
+    { "label": "Tier 3", "corners": [[286, 361], [318, 386]] },
+    { "label": "Tier 4", "corners": [[56, 131], [73, 142]] },
+    { "label": "Tier 1", "corners": [[430, 128], [443, 132]] },
+    { "label": "Tier 4", "corners": [[610, 143], [646, 167]] },
+    { "label": "Tier 3", "corners": [[499, 306], [540, 352]] },
+    { "label": "Tier 3", "corners": [[908, 440], [943, 464]] },
+    { "label": "Tier 5", "corners": [[883, 692], [919, 712]] },
+    { "label": "Tier 4", "corners": [[902, 815], [964, 840]] },
+    { "label": "Tier 2", "corners": [[143, 930], [159, 947]] }
+  ],
+  "forays": [
+    {
+      "label": "Aran'Kesh",
+      "shortLabel": "Kesh",
+      "palette": { "fill": "#a98aed", "outline": "#cbb6ff" },
+      "locations": [
+        [[463, 803], [480, 814]],
+        [[620, 771], [637, 782]],
+        [[532, 615], [552, 625]],
+        [[327, 643], [342, 651]],
+        [[334, 590], [349, 599]],
+        [[351, 534], [368, 544]],
+        [[473, 290], [485, 297]],
+        [[229, 313], [244, 323]],
+        [[300, 168], [324, 182]]
+      ]
+    },
+    {
+      "label": "Mirror Tower",
+      "shortLabel": "Tower",
+      "palette": { "fill": "#51c6c4", "outline": "#86e5df" },
+      "locations": [
+        [[466, 259], [481, 269]],
+        [[546, 266], [563, 275]],
+        [[375, 360], [396, 374]],
+        [[461, 608], [481, 618]],
+        [[553, 698], [565, 705]],
+        [[602, 733], [617, 741]]
+      ]
+    },
+    {
+      "label": "Fortress",
+      "shortLabel": "Fort",
+      "palette": { "fill": "#e2b64c", "outline": "#ffe09a" },
+      "locations": [
+        [[354, 683], [370, 692]],
+        [[382, 586], [397, 595]],
+        [[436, 592], [451, 601]],
+        [[242, 373], [258, 382]],
+        [[410, 346], [430, 358]]
+      ]
+    }
+  ],
+  "windBoundaries": [
+    { "rows": [290, 291], "north": "south", "south": "northeast" },
+    { "rows": [590, 591], "north": "northeast", "south": "southeast" },
+    { "rows": [890, 891], "north": "southeast", "south": "west" },
+    { "rows": [1199, 1200], "north": "west", "south": "southwest" }
+  ]
+}
